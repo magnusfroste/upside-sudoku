@@ -252,3 +252,9 @@
 html, body, button, input, select, textarea {
   font-family: 'Fredoka', 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
+
+/* Skolappar's Kotten home button sits in the top-left corner: while the stats bar would reach
+   its 80 × 80 px, the bar starts below it */
+@media (max-width: 840px) {
+  .kotten-fri { padding-top: calc(68px + env(safe-area-inset-top)); }
+}

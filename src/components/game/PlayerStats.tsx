@@ -31,7 +31,7 @@ export function PlayerStats({ progress, onUpdateProfile, onResetProgress, onShow
   };
 
   return (
-    <div className="w-full max-w-2xl mx-auto mb-6">
+    <div className="w-full max-w-2xl mx-auto mb-6 kotten-fri">
       {/* Main stats bar */}
       <div className="flex items-center gap-3 p-3 bg-card/50 border border-border/50 rounded-lg">
         {/* Avatar & Name */}
